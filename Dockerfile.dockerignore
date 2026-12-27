@@ -1,0 +1,5 @@
+.git
+euroc
+euroc_*
+results
+**/__pycache__
